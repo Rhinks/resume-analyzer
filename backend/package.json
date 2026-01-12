@@ -1,0 +1,37 @@
+{
+  "name": "resume_analyzer",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "mastra": "^0.18.9"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "mastra dev",
+    "build": "mastra build",
+    "start": "mastra start"
+  },
+  "dependencies": {
+    "@elysiajs/cors": "^1.4.1",
+    "@mastra/core": "^0.24.9",
+    "@mastra/evals": "^0.14.4",
+    "@mastra/libsql": "^0.16.4",
+    "@mastra/loggers": "^0.10.19",
+    "@mastra/memory": "^0.15.13",
+    "@types/node": "^25.0.5",
+    "cors": "^2.8.5",
+    "elysia": "^1.4.21",
+    "multipart": "^0.1.5",
+    "openai": "^6.16.0",
+    "pdf-parse": "^2.4.5",
+    "unpdf": "^1.4.0",
+    "zod": "^4"
+  }
+}
